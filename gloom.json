@@ -1,0 +1,26 @@
+{
+  "id": "buildout",
+  "name": "TheBuildout",
+  "tagline": "AI infrastructure intelligence: themes, companies, sites, and intel",
+  "description": "Data center and semiconductor supply chain intelligence from TheBuildout: themes, companies, sites, hiring, power deals, and map facilities layer.",
+  "categories": [
+    "data",
+    "research"
+  ],
+  "targets": [
+    "cli",
+    "tui",
+    "desktop",
+    "web"
+  ],
+  "hosts": [
+    "api.thebuildout.ai"
+  ],
+  "contributes": {
+    "panes": [
+      "buildout",
+      "buildout-company"
+    ]
+  },
+  "minGloom": "0.20.26"
+}
