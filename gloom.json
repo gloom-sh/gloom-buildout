@@ -20,6 +20,18 @@
     "panes": [
       "buildout",
       "buildout-company"
+    ],
+    "shortcuts": [
+      {
+        "code": "TBO",
+        "name": "TheBuildout",
+        "description": "AI infrastructure themes, companies, sites and intel."
+      },
+      {
+        "code": "TBOC",
+        "name": "TheBuildout Company",
+        "description": "One company's power and hosting deals, suppliers, customers, sites and hiring."
+      }
     ]
   },
   "minGloom": "0.20.26"
