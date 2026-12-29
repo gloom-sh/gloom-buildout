@@ -1,5 +1,5 @@
 import { MISSING_VALUE } from "gloomberb/utils";
-import { colors } from "gloomberb/theme";
+import { colors, priceColor } from "gloomberb/theme";
 import type { BuildoutReportSection, RawObject } from "../model/types";
 import { dateShort, textOrNull, uniqueStrings } from "../format";
 
@@ -22,8 +22,8 @@ export function booleanText(value: boolean | null | undefined) {
 
 export function recommendationColor(value: string | null | undefined) {
   const normalized = (value ?? "").toLowerCase();
-  if (normalized.includes("buy")) return colors.positive;
-  if (normalized.includes("sell")) return colors.negative;
+  if (normalized.includes("buy")) return priceColor(1, colors);
+  if (normalized.includes("sell")) return priceColor(-1, colors);
   if (normalized.includes("hold")) return colors.neutral;
   return colors.textDim;
 }
